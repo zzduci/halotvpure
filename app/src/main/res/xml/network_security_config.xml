@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Public weather and film providers use HTTPS with their host-specific trust anchors. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">sylvan.apple.com</domain>
+        <trust-anchors>
+            <certificates src="@raw/apple_root_ca" />
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">api.open-meteo.com</domain>
+        <domain includeSubdomains="false">geocoding-api.open-meteo.com</domain>
+        <domain includeSubdomains="false">ipinfo.io</domain>
+        <domain includeSubdomains="false">ipwho.is</domain>
+        <domain includeSubdomains="false">ipv4.icanhazip.com</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/wallpaper_roots" />
+        </trust-anchors>
+    </domain-config>
+    <domain-config>
+        <domain includeSubdomains="false">ygn-bing-wallpaper.pages.dev</domain>
+        <domain includeSubdomains="false">www.bing.com</domain>
+        <domain includeSubdomains="false">cdn.bimg.cc</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/wallpaper_roots" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

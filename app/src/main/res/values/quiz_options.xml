@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quiz_settings">Quiz settings</string>
+    <string name="quiz_stage">Age or grade</string>
+    <string name="quiz_stage_12">Grades 1–2</string>
+    <string name="quiz_stage_34">Grades 3–4</string>
+    <string name="quiz_stage_56">Grades 5–6</string>
+    <string name="quiz_subject">Question type</string>
+    <string name="quiz_subject_all">Mixed</string>
+    <string name="quiz_subject_math">Math</string>
+    <string name="quiz_subject_english">English</string>
+    <string name="quiz_subject_poetry">Poetry</string>
+    <string name="parent_quiz_hint">Parent questions: scan the settings QR code and open Kids &amp; elders on your phone.</string>
+    <string name="quiz_stage_choose">Select age or grade</string>
+    <string name="quiz_stage_intro">Early learners</string>
+    <string name="quiz_stage_preschool">Kindergarten</string>
+    <string name="quiz_subject_life">Everyday knowledge</string>
+    <string name="quiz_subject_logic">Logic and patterns</string>
+    <string name="quiz_subject_science">Natural science</string>
+    <string name="kids_dock_count">Dock app count</string>
+</resources>

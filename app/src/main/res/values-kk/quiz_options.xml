@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quiz_settings">Викторина баптаулары</string>
+    <string name="quiz_stage">Жас немесе сынып</string>
+    <string name="quiz_stage_12">1–2 сынып</string>
+    <string name="quiz_stage_34">3–4 сынып</string>
+    <string name="quiz_stage_56">5–6 сынып</string>
+    <string name="quiz_subject">Сұрақ түрі</string>
+    <string name="quiz_subject_all">Аралас</string>
+    <string name="quiz_subject_math">Математика</string>
+    <string name="quiz_subject_english">Ағылшын</string>
+    <string name="quiz_subject_poetry">Өлең</string>
+    <string name="parent_quiz_hint">Ата-ана сұрақтары: баптаудағы QR кодын сканерлеп, телефонда отбасы бөлімін ашыңыз.</string>
+    <string name="quiz_stage_choose">Жас немесе сынып таңдаңыз</string>
+    <string name="quiz_stage_intro">Бастапқы таным</string>
+    <string name="quiz_stage_preschool">Балабақша</string>
+    <string name="quiz_subject_life">Тұрмыстық білім</string>
+    <string name="quiz_subject_logic">Логика және заңдылықтар</string>
+    <string name="quiz_subject_science">Жаратылыстану</string>
+    <string name="kids_dock_count">Dock қолданбалар саны</string>
+</resources>

@@ -1,0 +1,10 @@
+/local
+/.tooling/
+/dist/
+local.properties
+.gradle/
+.kotlin/
+**/build/
+lite/lite-assets/
+*.log
+.DS_Store
